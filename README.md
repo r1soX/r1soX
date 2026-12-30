@@ -75,6 +75,22 @@
 
 ---
 
+## ❤️ Support My Work · Поддержать проекты
+
+<div align="center">
+
+If my open-source projects save you time, you can support their development and help fund an **Apple Developer ID** for officially notarized macOS builds.
+
+*Если мои open-source проекты экономят вам время, вы можете поддержать их развитие и сбор на **Apple Developer ID** для официальной подписи и нотаризации macOS-сборок.*
+
+<br />
+
+[![Support on Boosty](https://img.shields.io/badge/Support%20on%20Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/r1soX/donate)
+
+</div>
+
+---
+
 <div align="center">
 
 *Always learning. Always building.*  
